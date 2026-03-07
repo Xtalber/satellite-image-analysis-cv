@@ -1,0 +1,7 @@
+{
+  "n_pixels": 6430,
+  "pytorch_mlp_accuracy": 0.8313,
+  "pytorch_mlp_f1": 0.7872,
+  "hgb_accuracy": 0.9191,
+  "hgb_f1": 0.9169
+}
